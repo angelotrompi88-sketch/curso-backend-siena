@@ -1,0 +1,20 @@
+### Registrar reporte 1 (POST)
+POST http://localhost:3000/reportes
+Content-Type: application/json
+
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Daño en alumbrado público"
+}
+
+### Registrar reporte 2 (POST)
+POST http://localhost:3000/reportes
+Content-Type: application/json
+
+{
+  "tipo": "Ambiente",
+  "descripcion": "Acumulación de residuos en una zona comunitaria"
+}
+
+### Consultar todos los reportes (GET)
+GET http://localhost:3000/reportes

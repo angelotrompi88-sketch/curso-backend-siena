@@ -1,0 +1,19 @@
+Al realizar una petición HTTP GET a la ruta http://localhost:3000/reportes, el servidor Express responde enviando el estado actual del array global 'reportes' en formato JSON.
+
+Si la consulta se realiza justo después de encender el servidor, este devuelve un arreglo vacío `[]`. Sin embargo, tras haber enviado peticiones POST exitosas para registrar incidencias, la ruta GET retorna una lista estructurada con todos los objetos acumulados en la memoria volatil del servidor, asignándole a cada uno un identificador numérico único e incremental generado mediante la propiedad 'reportes.length + 1'. 
+
+Ejemplo de respuesta obtenida tras registrar los datos de prueba:
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  },
+  {
+    "id": 2,
+    "tipo": "Ambiente",
+    "descripcion": "Acumulación de residuos en una zona comunitaria"
+  }
+]
+
+Cabe destacar que debido a que el almacenamiento se maneja estrictamente en la memoria RAM del proceso de Node.js, si el servidor se detiene o se reinicia, el array vuelve a su estado inicial vacío.
