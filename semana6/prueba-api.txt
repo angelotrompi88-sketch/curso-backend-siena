@@ -1,0 +1,11 @@
+Al enviar una petición HTTP POST a la ruta http://localhost:3000/registro con el JSON de prueba de María, el middleware 'express.json()' procesa el cuerpo de la solicitud y permite que Express lo lea mediante 'req.body'.
+
+El servidor devuelve una respuesta exitosa con un estado HTTP 200 OK y el siguiente objeto JSON:
+
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+Esto demuestra que el servidor Express capturó correctamente las variables desde el cliente y las mapeó de vuelta en la respuesta.

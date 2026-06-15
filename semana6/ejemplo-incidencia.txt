@@ -1,0 +1,4 @@
+{
+  "tipo": "Iluminación pública",
+  "descripcion": "La comunidad reporta que una lámpara del parque principal no funciona desde hace varios días, lo que genera inseguridad en las noches."
+}
